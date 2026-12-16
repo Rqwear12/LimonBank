@@ -7,7 +7,7 @@ import SwiftUI
 struct LimonBankApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootTabView()
         }
     }
 }
